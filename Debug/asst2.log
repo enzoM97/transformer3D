@@ -1,0 +1,117 @@
+﻿cl : línea de comandos  warning D9035: La opción 'Gm' está desusada y se quitará en próximas versiones
+  asst2.cpp
+C:\Users\enzom\Documents\facultad\graficos\2026\proyectos\proyecto3\hw3d\asst2.cpp(37,17): warning C4996: 'std::tr1': warning STL4002: The non-Standard std::tr1 namespace and TR1-only machinery are deprecated and will be REMOVED. You can define _SILENCE_TR1_NAMESPACE_DEPRECATION_WARNING to suppress this warning.
+C:\Users\enzom\Documents\facultad\graficos\2026\proyectos\proyecto3\hw3d\asst2.cpp(62,34): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
+C:\Users\enzom\Documents\facultad\graficos\2026\proyectos\proyecto3\hw3d\asst2.cpp(126,9): warning C4005: 'FIELD_OFFSET': redefinición de macro
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\winnt.h(1291,9):
+      vea la definición anterior de “FIELD_OFFSET”
+  
+C:\Users\enzom\Documents\facultad\graficos\2026\proyectos\proyecto3\hw3d\asst2.cpp(419,126): warning C4244: '=': conversión de 'double' a 'float'; posible pérdida de datos
+C:\Users\enzom\Documents\facultad\graficos\2026\proyectos\proyecto3\hw3d\asst2.cpp(663,75): warning C4244: 'argumento': conversión de 'const T' a 'const GLfloat'; posible pérdida de datos
+C:\Users\enzom\Documents\facultad\graficos\2026\proyectos\proyecto3\hw3d\asst2.cpp(663,75): warning C4244:         with
+C:\Users\enzom\Documents\facultad\graficos\2026\proyectos\proyecto3\hw3d\asst2.cpp(663,75): warning C4244:         [
+C:\Users\enzom\Documents\facultad\graficos\2026\proyectos\proyecto3\hw3d\asst2.cpp(663,75): warning C4244:             T=double
+C:\Users\enzom\Documents\facultad\graficos\2026\proyectos\proyecto3\hw3d\asst2.cpp(663,75): warning C4244:         ]
+C:\Users\enzom\Documents\facultad\graficos\2026\proyectos\proyecto3\hw3d\asst2.cpp(663,61): warning C4244: 'argumento': conversión de 'const T' a 'const GLfloat'; posible pérdida de datos
+C:\Users\enzom\Documents\facultad\graficos\2026\proyectos\proyecto3\hw3d\asst2.cpp(663,61): warning C4244:         with
+C:\Users\enzom\Documents\facultad\graficos\2026\proyectos\proyecto3\hw3d\asst2.cpp(663,61): warning C4244:         [
+C:\Users\enzom\Documents\facultad\graficos\2026\proyectos\proyecto3\hw3d\asst2.cpp(663,61): warning C4244:             T=double
+C:\Users\enzom\Documents\facultad\graficos\2026\proyectos\proyecto3\hw3d\asst2.cpp(663,61): warning C4244:         ]
+C:\Users\enzom\Documents\facultad\graficos\2026\proyectos\proyecto3\hw3d\asst2.cpp(663,47): warning C4244: 'argumento': conversión de 'const T' a 'const GLfloat'; posible pérdida de datos
+C:\Users\enzom\Documents\facultad\graficos\2026\proyectos\proyecto3\hw3d\asst2.cpp(663,47): warning C4244:         with
+C:\Users\enzom\Documents\facultad\graficos\2026\proyectos\proyecto3\hw3d\asst2.cpp(663,47): warning C4244:         [
+C:\Users\enzom\Documents\facultad\graficos\2026\proyectos\proyecto3\hw3d\asst2.cpp(663,47): warning C4244:             T=double
+C:\Users\enzom\Documents\facultad\graficos\2026\proyectos\proyecto3\hw3d\asst2.cpp(663,47): warning C4244:         ]
+C:\Users\enzom\Documents\facultad\graficos\2026\proyectos\proyecto3\hw3d\asst2.cpp(664,76): warning C4244: 'argumento': conversión de 'const T' a 'const GLfloat'; posible pérdida de datos
+C:\Users\enzom\Documents\facultad\graficos\2026\proyectos\proyecto3\hw3d\asst2.cpp(664,76): warning C4244:         with
+C:\Users\enzom\Documents\facultad\graficos\2026\proyectos\proyecto3\hw3d\asst2.cpp(664,76): warning C4244:         [
+C:\Users\enzom\Documents\facultad\graficos\2026\proyectos\proyecto3\hw3d\asst2.cpp(664,76): warning C4244:             T=double
+C:\Users\enzom\Documents\facultad\graficos\2026\proyectos\proyecto3\hw3d\asst2.cpp(664,76): warning C4244:         ]
+C:\Users\enzom\Documents\facultad\graficos\2026\proyectos\proyecto3\hw3d\asst2.cpp(664,62): warning C4244: 'argumento': conversión de 'const T' a 'const GLfloat'; posible pérdida de datos
+C:\Users\enzom\Documents\facultad\graficos\2026\proyectos\proyecto3\hw3d\asst2.cpp(664,62): warning C4244:         with
+C:\Users\enzom\Documents\facultad\graficos\2026\proyectos\proyecto3\hw3d\asst2.cpp(664,62): warning C4244:         [
+C:\Users\enzom\Documents\facultad\graficos\2026\proyectos\proyecto3\hw3d\asst2.cpp(664,62): warning C4244:             T=double
+C:\Users\enzom\Documents\facultad\graficos\2026\proyectos\proyecto3\hw3d\asst2.cpp(664,62): warning C4244:         ]
+C:\Users\enzom\Documents\facultad\graficos\2026\proyectos\proyecto3\hw3d\asst2.cpp(664,48): warning C4244: 'argumento': conversión de 'const T' a 'const GLfloat'; posible pérdida de datos
+C:\Users\enzom\Documents\facultad\graficos\2026\proyectos\proyecto3\hw3d\asst2.cpp(664,48): warning C4244:         with
+C:\Users\enzom\Documents\facultad\graficos\2026\proyectos\proyecto3\hw3d\asst2.cpp(664,48): warning C4244:         [
+C:\Users\enzom\Documents\facultad\graficos\2026\proyectos\proyecto3\hw3d\asst2.cpp(664,48): warning C4244:             T=double
+C:\Users\enzom\Documents\facultad\graficos\2026\proyectos\proyecto3\hw3d\asst2.cpp(664,48): warning C4244:         ]
+C:\Users\enzom\Documents\facultad\graficos\2026\proyectos\proyecto3\hw3d\asst2.cpp(673,47): warning C4305: 'argumento': truncamiento de 'double' a 'const GLfloat'
+C:\Users\enzom\Documents\facultad\graficos\2026\proyectos\proyecto3\hw3d\asst2.cpp(673,41): warning C4305: 'argumento': truncamiento de 'double' a 'const GLfloat'
+C:\Users\enzom\Documents\facultad\graficos\2026\proyectos\proyecto3\hw3d\asst2.cpp(673,36): warning C4305: 'argumento': truncamiento de 'double' a 'const GLfloat'
+C:\Users\enzom\Documents\facultad\graficos\2026\proyectos\proyecto3\hw3d\asst2.cpp(934,31): warning C4305: 'argumento': truncamiento de 'double' a 'GLclampf'
+C:\Users\enzom\Documents\facultad\graficos\2026\proyectos\proyecto3\hw3d\asst2.cpp(934,20): warning C4305: 'argumento': truncamiento de 'double' a 'GLclampf'
+C:\Users\enzom\Documents\facultad\graficos\2026\proyectos\proyecto3\hw3d\geometrymaker.h(58,11): warning C4244: 'inicializando': conversión de 'double' a 'float'; posible pérdida de datos
+  (compilando archivo de origen "asst2.cpp")
+      C:\Users\enzom\Documents\facultad\graficos\2026\proyectos\proyecto3\hw3d\geometrymaker.h(58,11):
+      el contexto de creación de instancias de la plantilla (el más antiguo primero) es
+          C:\Users\enzom\Documents\facultad\graficos\2026\proyectos\proyecto3\hw3d\asst2.cpp(380,3):
+          Vea la referencia a la creación de una instancia de la función plantilla "void makeCube<std::_Vector_iterator<std::_Vector_val<std::_Simple_types<_Ty>>>,std::_Vector_iterator<std::_Vector_val<std::_Simple_types<unsigned short>>>>(float,VtxOutIter,IdxOutIter)" que se está compilando
+          with
+          [
+              _Ty=VertexPN,
+              VtxOutIter=std::_Vector_iterator<std::_Vector_val<std::_Simple_types<VertexPN>>>,
+              IdxOutIter=std::_Vector_iterator<std::_Vector_val<std::_Simple_types<unsigned short>>>
+          ]
+  
+C:\Users\enzom\Documents\facultad\graficos\2026\proyectos\proyecto3\hw3d\geometrymaker.h(148,15): warning C4244: 'inicializando': conversión de '_Ty' a 'float'; posible pérdida de datos
+C:\Users\enzom\Documents\facultad\graficos\2026\proyectos\proyecto3\hw3d\geometrymaker.h(148,15): warning C4244:         with
+C:\Users\enzom\Documents\facultad\graficos\2026\proyectos\proyecto3\hw3d\geometrymaker.h(148,15): warning C4244:         [
+C:\Users\enzom\Documents\facultad\graficos\2026\proyectos\proyecto3\hw3d\geometrymaker.h(148,15): warning C4244:             _Ty=double
+C:\Users\enzom\Documents\facultad\graficos\2026\proyectos\proyecto3\hw3d\geometrymaker.h(148,15): warning C4244:         ]
+  (compilando archivo de origen "asst2.cpp")
+      C:\Users\enzom\Documents\facultad\graficos\2026\proyectos\proyecto3\hw3d\geometrymaker.h(148,15):
+      el contexto de creación de instancias de la plantilla (el más antiguo primero) es
+          C:\Users\enzom\Documents\facultad\graficos\2026\proyectos\proyecto3\hw3d\asst2.cpp(392,3):
+          Vea la referencia a la creación de una instancia de la función plantilla "void makeSphere<std::_Vector_iterator<std::_Vector_val<std::_Simple_types<_Ty>>>,std::_Vector_iterator<std::_Vector_val<std::_Simple_types<unsigned short>>>>(float,int,int,VtxOutIter,IdxOutIter)" que se está compilando
+          with
+          [
+              _Ty=VertexPN,
+              VtxOutIter=std::_Vector_iterator<std::_Vector_val<std::_Simple_types<VertexPN>>>,
+              IdxOutIter=std::_Vector_iterator<std::_Vector_val<std::_Simple_types<unsigned short>>>
+          ]
+  
+C:\Users\enzom\Documents\facultad\graficos\2026\proyectos\proyecto3\hw3d\geometrymaker.h(149,15): warning C4244: 'inicializando': conversión de '_Ty' a 'float'; posible pérdida de datos
+C:\Users\enzom\Documents\facultad\graficos\2026\proyectos\proyecto3\hw3d\geometrymaker.h(149,15): warning C4244:         with
+C:\Users\enzom\Documents\facultad\graficos\2026\proyectos\proyecto3\hw3d\geometrymaker.h(149,15): warning C4244:         [
+C:\Users\enzom\Documents\facultad\graficos\2026\proyectos\proyecto3\hw3d\geometrymaker.h(149,15): warning C4244:             _Ty=double
+C:\Users\enzom\Documents\facultad\graficos\2026\proyectos\proyecto3\hw3d\geometrymaker.h(149,15): warning C4244:         ]
+  (compilando archivo de origen "asst2.cpp")
+  
+C:\Users\enzom\Documents\facultad\graficos\2026\proyectos\proyecto3\hw3d\geometrymaker.h(150,15): warning C4244: 'inicializando': conversión de '_Ty' a 'float'; posible pérdida de datos
+C:\Users\enzom\Documents\facultad\graficos\2026\proyectos\proyecto3\hw3d\geometrymaker.h(150,15): warning C4244:         with
+C:\Users\enzom\Documents\facultad\graficos\2026\proyectos\proyecto3\hw3d\geometrymaker.h(150,15): warning C4244:         [
+C:\Users\enzom\Documents\facultad\graficos\2026\proyectos\proyecto3\hw3d\geometrymaker.h(150,15): warning C4244:             _Ty=double
+C:\Users\enzom\Documents\facultad\graficos\2026\proyectos\proyecto3\hw3d\geometrymaker.h(150,15): warning C4244:         ]
+  (compilando archivo de origen "asst2.cpp")
+  
+C:\Users\enzom\Documents\facultad\graficos\2026\proyectos\proyecto3\hw3d\geometrymaker.h(153,38): warning C4244: 'argumento': conversión de '_Ty' a 'const T'; posible pérdida de datos
+C:\Users\enzom\Documents\facultad\graficos\2026\proyectos\proyecto3\hw3d\geometrymaker.h(153,38): warning C4244:         with
+C:\Users\enzom\Documents\facultad\graficos\2026\proyectos\proyecto3\hw3d\geometrymaker.h(153,38): warning C4244:         [
+C:\Users\enzom\Documents\facultad\graficos\2026\proyectos\proyecto3\hw3d\geometrymaker.h(153,38): warning C4244:             _Ty=double
+C:\Users\enzom\Documents\facultad\graficos\2026\proyectos\proyecto3\hw3d\geometrymaker.h(153,38): warning C4244:         ]
+C:\Users\enzom\Documents\facultad\graficos\2026\proyectos\proyecto3\hw3d\geometrymaker.h(153,38): warning C4244:         and
+C:\Users\enzom\Documents\facultad\graficos\2026\proyectos\proyecto3\hw3d\geometrymaker.h(153,38): warning C4244:         [
+C:\Users\enzom\Documents\facultad\graficos\2026\proyectos\proyecto3\hw3d\geometrymaker.h(153,38): warning C4244:             T=float
+C:\Users\enzom\Documents\facultad\graficos\2026\proyectos\proyecto3\hw3d\geometrymaker.h(153,38): warning C4244:         ]
+  (compilando archivo de origen "asst2.cpp")
+  
+C:\Users\enzom\Documents\facultad\graficos\2026\proyectos\proyecto3\hw3d\geometrymaker.h(153,16): warning C4244: 'argumento': conversión de '_Ty' a 'const T'; posible pérdida de datos
+C:\Users\enzom\Documents\facultad\graficos\2026\proyectos\proyecto3\hw3d\geometrymaker.h(153,16): warning C4244:         with
+C:\Users\enzom\Documents\facultad\graficos\2026\proyectos\proyecto3\hw3d\geometrymaker.h(153,16): warning C4244:         [
+C:\Users\enzom\Documents\facultad\graficos\2026\proyectos\proyecto3\hw3d\geometrymaker.h(153,16): warning C4244:             _Ty=double
+C:\Users\enzom\Documents\facultad\graficos\2026\proyectos\proyecto3\hw3d\geometrymaker.h(153,16): warning C4244:         ]
+C:\Users\enzom\Documents\facultad\graficos\2026\proyectos\proyecto3\hw3d\geometrymaker.h(153,16): warning C4244:         and
+C:\Users\enzom\Documents\facultad\graficos\2026\proyectos\proyecto3\hw3d\geometrymaker.h(153,16): warning C4244:         [
+C:\Users\enzom\Documents\facultad\graficos\2026\proyectos\proyecto3\hw3d\geometrymaker.h(153,16): warning C4244:             T=float
+C:\Users\enzom\Documents\facultad\graficos\2026\proyectos\proyecto3\hw3d\geometrymaker.h(153,16): warning C4244:         ]
+  (compilando archivo de origen "asst2.cpp")
+  
+C:\Users\enzom\Documents\facultad\graficos\2026\proyectos\proyecto3\hw3d\geometrymaker.h(159,33): warning C4244: 'argumento': conversión de 'double' a 'float'; posible pérdida de datos
+  (compilando archivo de origen "asst2.cpp")
+  
+C:\Users\enzom\Documents\facultad\graficos\2026\proyectos\proyecto3\hw3d\geometrymaker.h(159,19): warning C4244: 'argumento': conversión de 'double' a 'float'; posible pérdida de datos
+  (compilando archivo de origen "asst2.cpp")
+  
+  asst2.vcxproj -> C:\Users\enzom\Documents\facultad\graficos\2026\proyectos\proyecto3\hw3d\Debug\asst2.exe
